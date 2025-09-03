@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://j5aae5af7bds"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_kk7e6"]
+[ext_resource type="Texture2D" uid="uid://bu4bdme576mbk" path="res://sprites/personas/rat_scout.png" id="1_soyqx"]
+[ext_resource type="Resource" uid="uid://u2ru7026rpj7" path="res://tiles/dagger.tres" id="2_5eho2"]
+
+[resource]
+script = ExtResource("1_kk7e6")
+name = ""
+enemy_image = ExtResource("1_soyqx")
+scene_link = ""
+attack = 20
+defence = 0
+health = 60
+can_heal = false
+grid_hard = 2
+new_tile = ExtResource("2_5eho2")

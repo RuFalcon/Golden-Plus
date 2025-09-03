@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dxogouqgwkbqn"
+path="res://.godot/imported/The Cookie Duel.mp3-8e072125363c82f02adad5caf09e501a.mp3str"
+
+[deps]
+
+source_file="res://sound/The Cookie Duel.mp3"
+dest_files=["res://.godot/imported/The Cookie Duel.mp3-8e072125363c82f02adad5caf09e501a.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

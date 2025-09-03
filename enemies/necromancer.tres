@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://ec68uhhd1di4"]
+
+[ext_resource type="Texture2D" uid="uid://cwcth53crmiyh" path="res://sprites/personas/necromancer.png" id="1_0hvah"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_yjlhh"]
+[ext_resource type="Resource" uid="uid://bcflmemfuathi" path="res://tiles/gold_shield.tres" id="2_ao1mr"]
+
+[resource]
+script = ExtResource("1_yjlhh")
+name = ""
+enemy_image = ExtResource("1_0hvah")
+scene_link = ""
+attack = 65
+defence = 30
+health = 180
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_ao1mr")

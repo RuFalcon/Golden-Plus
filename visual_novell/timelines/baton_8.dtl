@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:a0
+foorgon: Что дольше останется свежим\: пирог в холодильнике или пирог на столе? #id:a1
+- На столе #id:a2
+	foorgon: Неправильно! #id:a3
+- В холодильнике #id:a4
+	foorgon: Правильно #id:a5
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:a6
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:a7
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:a8
+	leave foorgon
+	leave cookie
+- Одинаково #id:a9
+	foorgon: Неправильно! #id:aa
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

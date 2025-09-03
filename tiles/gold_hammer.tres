@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://dtdj6cpq1mcdq"]
+
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_kjaw5"]
+[ext_resource type="Texture2D" uid="uid://3gwb4emeaj7i" path="res://sprites/weapons/tile_gold_hammer.png" id="1_wrj1v"]
+
+[resource]
+script = ExtResource("1_kjaw5")
+tile_type = 0
+front_image = ExtResource("1_wrj1v")
+tile_name = "Золотой молот"
+tile_label = "Атака +75"
+effect = 75
+mana_drain = 1

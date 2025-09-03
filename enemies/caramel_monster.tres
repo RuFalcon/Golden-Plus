@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://d1cvjf8qurwqw"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_4n1ms"]
+[ext_resource type="Texture2D" uid="uid://drjraycw2q7jy" path="res://sprites/personas/caramel_monster.png" id="1_ny6wd"]
+[ext_resource type="Resource" uid="uid://cja4jql5oy0ex" path="res://tiles/double_axe.tres" id="2_i20gg"]
+
+[resource]
+script = ExtResource("1_4n1ms")
+name = ""
+enemy_image = ExtResource("1_ny6wd")
+scene_link = ""
+attack = 65
+defence = 30
+health = 180
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_i20gg")

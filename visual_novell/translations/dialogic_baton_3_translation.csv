@@ -1,0 +1,15 @@
+keys,ru,en
+Text/69/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/6a/text,Что громче упадет на пол: мармеладный медведь или сухарь?,Which will fall to the floor louder: a gummy bear or a dryer?
+Choice/6b/text,Сухарь,Dryer
+Choice/6b/disabled_text,
+Text/6c/text,Правильно,That's right
+Text/6d/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/6e/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/6f/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/70/text,Мармеладный медведь,Gummy bear
+Choice/70/disabled_text,
+Text/71/text,Неправильно!,Wrong!
+Choice/72/text,Они упадут одинаково тихо,They will fall equally quietly
+Choice/72/disabled_text,
+Text/73/text,Неправильно!,Wrong!

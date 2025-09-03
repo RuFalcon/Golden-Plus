@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://d2bnsjnrhevbx"]
+
+[ext_resource type="Texture2D" uid="uid://be7qaxfymjtb2" path="res://sprites/personas/crossbowman_rat.png" id="1_2xd0r"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_j71s0"]
+[ext_resource type="Resource" uid="uid://bpdukfrhckbn5" path="res://tiles/axe.tres" id="2_m42mn"]
+
+[resource]
+script = ExtResource("1_j71s0")
+name = ""
+enemy_image = ExtResource("1_2xd0r")
+scene_link = ""
+attack = 40
+defence = 10
+health = 140
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_m42mn")

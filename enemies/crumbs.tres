@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://j6o0gxdemlpl"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_t3m0d"]
+[ext_resource type="Texture2D" uid="uid://bj6jsamfjht80" path="res://sprites/personas/crumbs.png" id="1_tic28"]
+[ext_resource type="Resource" uid="uid://driddrr47k4wg" path="res://tiles/health.tres" id="2_rjm8o"]
+
+[resource]
+script = ExtResource("1_t3m0d")
+name = "Банда «Крошки»"
+enemy_image = ExtResource("1_tic28")
+scene_link = "third"
+attack = 15
+defence = 0
+health = 45
+can_heal = false
+grid_hard = 1
+new_tile = ExtResource("2_rjm8o")

@@ -1,0 +1,186 @@
+[gd_scene load_steps=17 format=3 uid="uid://caludgayfq6u5"]
+
+[ext_resource type="Texture2D" uid="uid://dl5afo7dlhxbx" path="res://sprites/backgrounds/background.jpg" id="1_odu8x"]
+[ext_resource type="Script" uid="uid://c0b15eatxyldc" path="res://scripts/choice_scene.gd" id="1_pujqb"]
+[ext_resource type="Script" uid="uid://dyyrskg1qg32s" path="res://scripts/room.gd" id="2_vu6kp"]
+[ext_resource type="AudioStream" uid="uid://dhf57pblkca5i" path="res://sound/Quest for the Golden Cookie.mp3" id="3_25fiu"]
+[ext_resource type="Resource" uid="uid://diomkd5chsdq1" path="res://rooms/monster.tres" id="3_y0ux1"]
+[ext_resource type="Resource" uid="uid://bonsddjw11fx5" path="res://rooms/treasure.tres" id="4_06cyy"]
+[ext_resource type="PackedScene" uid="uid://d0kqt31lojrj2" path="res://scenes/room_button.tscn" id="4_cdysa"]
+[ext_resource type="Resource" uid="uid://gh1repggxbeu" path="res://rooms/question.tres" id="5_t7qmv"]
+[ext_resource type="Resource" uid="uid://b11nalick8pld" path="res://rooms/camp.tres" id="6_ad86j"]
+[ext_resource type="Resource" uid="uid://ckrfxmh3bat17" path="res://rooms/boss.tres" id="7_jatpq"]
+[ext_resource type="Texture2D" uid="uid://boagjhm8q5pnb" path="res://sprites/HeartBackground.png" id="11_51ot0"]
+[ext_resource type="Texture2D" uid="uid://dbde5klwt0jvj" path="res://sprites/HeartForeground.png" id="12_yavo8"]
+[ext_resource type="Texture2D" uid="uid://c7g5iimjsu5aj" path="res://sprites/Heart.png" id="13_e4vca"]
+[ext_resource type="Texture2D" uid="uid://bknewy55uat12" path="res://sprites/ManaBarEmpty.png" id="14_ycxg0"]
+[ext_resource type="Texture2D" uid="uid://da4fjpmd65xsg" path="res://sprites/ManaBar.png" id="15_gho7t"]
+[ext_resource type="Texture2D" uid="uid://dqwc6nh0iincs" path="res://sprites/ManaEllips.png" id="16_5xlad"]
+
+[node name="ChoiceScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pujqb")
+rooms = Array[ExtResource("2_vu6kp")]([ExtResource("3_y0ux1"), ExtResource("4_06cyy"), ExtResource("5_t7qmv"), ExtResource("6_ad86j"), ExtResource("7_jatpq")])
+
+[node name="BackgroundImage" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_odu8x")
+
+[node name="Title" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -402.5
+offset_top = 120.0
+offset_right = 402.5
+offset_bottom = 292.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 96
+text = "Выбери путь!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_25fiu")
+autoplay = true
+
+[node name="RoomContainer" type="HBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="RoomButton" parent="RoomContainer" instance=ExtResource("4_cdysa")]
+layout_mode = 2
+
+[node name="RoomButton2" parent="RoomContainer" instance=ExtResource("4_cdysa")]
+layout_mode = 2
+
+[node name="PlayerBar" type="TextureProgressBar" parent="."]
+visible = false
+layout_mode = 2
+offset_left = 116.0
+offset_top = 37.0
+offset_right = 476.0
+offset_bottom = 94.0
+value = 100.0
+texture_under = ExtResource("11_51ot0")
+texture_progress = ExtResource("12_yavo8")
+metadata/_edit_group_ = true
+
+[node name="PlayerHeart" type="TextureRect" parent="PlayerBar"]
+layout_mode = 1
+offset_left = -43.0
+offset_top = -15.0
+offset_right = 120.0
+offset_bottom = 127.0
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("13_e4vca")
+
+[node name="PlayerBarLabel" type="Label" parent="PlayerBar/PlayerHeart"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ManaContainer" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ManaTexture" type="TextureRect" parent="ManaContainer"]
+layout_mode = 0
+offset_left = 571.0
+offset_top = 93.9
+offset_right = 701.0
+offset_bottom = 689.9
+rotation = -1.5708
+scale = Vector2(0.43, 0.43)
+texture = ExtResource("14_ycxg0")
+
+[node name="ManaBar" type="TextureProgressBar" parent="ManaContainer"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 624.0
+offset_top = 80.0
+offset_right = 692.0
+offset_bottom = 482.0
+grow_horizontal = 2
+rotation = -1.5708
+scale = Vector2(0.43, 0.43)
+value = 100.0
+fill_mode = 3
+texture_progress = ExtResource("15_gho7t")
+
+[node name="Mana" type="TextureRect" parent="ManaContainer"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 501.0
+offset_top = -74.0
+offset_right = 701.0
+offset_bottom = 126.0
+grow_vertical = 0
+scale = Vector2(0.43, 0.43)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("16_5xlad")
+expand_mode = 1
+metadata/_edit_group_ = true
+
+[node name="ManaLabel" type="Label" parent="ManaContainer/Mana"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(100, 93)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 96
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1

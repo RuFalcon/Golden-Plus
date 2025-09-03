@@ -1,0 +1,82 @@
+[gd_scene load_steps=5 format=3 uid="uid://bft2gjpfm2glo"]
+
+[ext_resource type="Script" uid="uid://oq616i6iq6wi" path="res://scripts/game_over.gd" id="1_q1u3b"]
+[ext_resource type="Texture2D" uid="uid://bco8e6e3ppqni" path="res://sprites/GreenButton.png" id="2_axvub"]
+[ext_resource type="Texture2D" uid="uid://meq8bomjrlo" path="res://sprites/backgrounds/Dark.jpg" id="2_kuljs"]
+[ext_resource type="AudioStream" uid="uid://cs0hp7ck60fap" path="res://sound/trombon.mp3" id="3_7d448"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q1u3b")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kuljs")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -338.5
+offset_top = 200.0
+offset_right = 338.5
+offset_bottom = 329.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 96
+text = "Игра окончена"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RestartButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -130.0
+offset_top = -53.0
+offset_right = 130.0
+offset_bottom = 53.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset = Vector2(130, 53)
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_axvub")
+
+[node name="RestartButtonLabel" type="Label" parent="RestartButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 40
+text = "ЗАНОВО"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GameoverSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_7d448")
+autoplay = true
+
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

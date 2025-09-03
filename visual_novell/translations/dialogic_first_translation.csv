@@ -1,0 +1,12 @@
+keys,ru,en
+Text/d7/text,Зовите юного Печеньку,Call the young Cookie
+Text/d8/text,"Вызывали, ваше Глазурное?","You called, your Frostedness?"
+Text/d9/text,"Крысы украли Золотой Плюсик, и ты должен вернуть его. Мы не можем послать армию, чтобы не развязать войну. Ты пойдешь один, как дипломат, но... с кулаками.","The rats have stolen the Golden Plus, and you must retrieve it. We cannot send an army to avoid starting a war. You will go alone, as a diplomat, but... with fists."
+Text/da/text,Твоя задача побеждать всех врагов на пути и при этом самому остаться в живых. Если показатель здоровья упадёт до нуля - ты проиграешь.,Your task is to defeat all enemies in your path while staying alive yourself. If your health drops to zero - you will lose.
+Text/db/text,"Также у тебя есть показатели защиты и атаки. Атака - какой урон можешь нанести сопернику, защита - какой урон соперника можешь заблокировать.","You also have defense and attack stats. Attack determines how much damage you can deal to opponents, defense determines how much damage from opponents you can block."
+Text/dc/text,"По ходу битвы тебе надо будет запоминать и переворачивать по две  одинаковых карточки с оружием, бронёй и зельями.","During battle, you'll need to memorize and flip pairs of matching cards with weapons, armor, and potions."
+Text/dd/text,Когда перевернёшь две одинаковые карточки с оружием - добавишь себе атаку и нанесёшь врагу урон.,When you flip two matching weapon cards - you'll increase your attack and deal damage to the enemy.
+Text/de/text,Когда перевернёшь две одинаковые карточки со щитами или другой бронёй - добавишь себе защиту.,When you flip two matching cards with shields or other armor - you'll increase your defense.
+Text/df/text,Если ты ошибёшься и перевернёшь две разные карточки подряд - отнимется энергия (синяя шкала слева). Если она опустится до нуля - ты проиграешь.,If you make a mistake and flip two different cards in a row - you'll lose energy (blue bar on the left). If it drops to zero - you will lose.
+Text/e0/text,"У врагов есть свои показатели здоровья, атаки и защиты - внимательно следи за ними!","Enemies have their own health, attack, and defense stats - watch them carefully!"
+Text/e1/text,На этом обучение закончено - вперёд храбрый Печенька!,The training is complete - forward brave Cookie!

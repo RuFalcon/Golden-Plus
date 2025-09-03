@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+export_presets.cfg
+*.release
+*.debug
+# Assets folder can contain many temporary files
+.fseventsd/
+.Spotlight-V100/
+.Trashes/
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# macOS
+.DS_Store
+
+# C# / .NET
+.mono/
+.vscode/
+bin/
+obj/
+Temp/

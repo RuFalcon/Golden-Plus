@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:74
+foorgon: Какой сладости в чае больше\: одна ложка сахара или три кусочка рафинада? #id:75
+- Одна ложка сахара #id:76
+	foorgon: Неправильно! #id:77
+- Три кусочка рафинада #id:78
+	foorgon: Правильно #id:79
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:7a
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:7b
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:7c
+	leave foorgon
+	leave cookie
+- Они одинаковы #id:7d
+	foorgon: Неправильно! #id:7e
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:3d
+foorgon: Если положить на весы горсть изюма и горсть орехов одинакового объёма, что будет тяжелее? #id:3e
+- Изюм #id:3f
+	foorgon: Неправильно! #id:40
+- Орехи #id:41
+	foorgon: Правильно #id:42
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:43
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:44
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:45
+	leave foorgon
+	leave cookie
+- Они весят одинаково #id:46
+	foorgon: Неправильно! #id:47
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

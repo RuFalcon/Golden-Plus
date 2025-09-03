@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:32
+foorgon: Что быстрее застынет\: взбитые сливки или заварной крем? #id:33
+- Заварной крем #id:34
+	foorgon: Правильно #id:35
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:36
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:37
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:38
+	leave foorgon
+	leave cookie
+- Взбитые сливки #id:39
+	foorgon: Неправильно! #id:3a
+- Они застынут одновременно #id:3b
+	foorgon: Неправильно! #id:3c
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

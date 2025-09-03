@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bhctg7jvoronk"
+
+[deps]
+
+files=["res://visual_novell/translations/dialogic_character_translations.ru.translation", "res://visual_novell/translations/dialogic_character_translations.en.translation"]
+
+source_file="res://visual_novell/translations/dialogic_character_translations.csv"
+dest_files=["res://visual_novell/translations/dialogic_character_translations.ru.translation", "res://visual_novell/translations/dialogic_character_translations.en.translation"]
+
+[params]
+
+compress=true
+delimiter=0

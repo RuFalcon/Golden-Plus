@@ -1,0 +1,15 @@
+keys,ru,en
+Text/48/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/49/text,Что быстрее впитает сироп: бисквит или пирог?,Which will soak up the syrup faster: the sponge or the cake?
+Choice/4a/text,Бисквит,Sponge
+Choice/4a/disabled_text,
+Text/4b/text,Неправильно!,Wrong!
+Choice/4c/text,Пирог,Cake
+Choice/4c/disabled_text,
+Text/4d/text,Правильно,That's right
+Text/4e/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/4f/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/50/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/51/text,Они впитают сироп одинаково,They will absorb the syrup equally
+Choice/51/disabled_text,
+Text/52/text,Неправильно!,Wrong!

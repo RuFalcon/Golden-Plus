@@ -1,0 +1,9 @@
+keys,ru,en
+Choice/b6/text,Открыть сундук,Open chest
+Choice/b6/disabled_text,,
+Text/b7/text,Ты получаешь +5 маны!,You gain +5 mana!
+Text/b8/text,Ты ничего не получил,You got nothing
+Text/b9/text,А сундук-то оказался с сюрпризом...,The chest turned out to have a surprise...
+Choice/ba/text,Не открывать,Don't open
+Choice/ba/disabled_text,,
+Text/bb/text,Вы возвращаетесь на карту,You return to the map

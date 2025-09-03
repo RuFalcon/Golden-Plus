@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cb8t3gs0ehxn1"]
+
+[ext_resource type="Texture2D" uid="uid://dknkuus0ye8l6" path="res://sprites/personas/crusher.png" id="1_iq26j"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_wjfcm"]
+[ext_resource type="Resource" uid="uid://calp00ex82y84" path="res://tiles/gold_dagger.tres" id="2_vf8n1"]
+
+[resource]
+script = ExtResource("1_wjfcm")
+name = "Гоблин Крошитель"
+enemy_image = ExtResource("1_iq26j")
+scene_link = "heal"
+attack = 20
+defence = 0
+health = 100
+can_heal = false
+grid_hard = 2
+new_tile = ExtResource("2_vf8n1")

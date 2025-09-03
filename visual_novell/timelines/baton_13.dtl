@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:48
+foorgon: Что быстрее впитает сироп\: бисквит или пирог? #id:49
+- Бисквит #id:4a
+	foorgon: Неправильно! #id:4b
+- Пирог #id:4c
+	foorgon: Правильно #id:4d
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:4e
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:4f
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:50
+	leave foorgon
+	leave cookie
+- Они впитают сироп одинаково #id:51
+	foorgon: Неправильно! #id:52
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

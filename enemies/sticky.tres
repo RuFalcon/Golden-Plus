@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://dp83kwrabjs6e"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_kv5kj"]
+[ext_resource type="Texture2D" uid="uid://boqu6pmv5e70i" path="res://sprites/personas/sticky.png" id="1_pokbb"]
+[ext_resource type="Resource" uid="uid://bgf6pmk2a3odp" path="res://tiles/spear.tres" id="2_mpnxl"]
+
+[resource]
+script = ExtResource("1_kv5kj")
+name = "Липкий Разбойник"
+enemy_image = ExtResource("1_pokbb")
+scene_link = "seven"
+attack = 25
+defence = 0
+health = 100
+can_heal = false
+grid_hard = 2
+new_tile = ExtResource("2_mpnxl")

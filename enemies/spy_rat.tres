@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://b1oi2ykl047wq"]
+
+[ext_resource type="Texture2D" uid="uid://dtpxlmlcdkf8s" path="res://sprites/personas/spy_rat.png" id="1_g6s77"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_tuowf"]
+[ext_resource type="Resource" uid="uid://bded0fhq6yvqv" path="res://tiles/Mana.tres" id="2_d4t5p"]
+
+[resource]
+script = ExtResource("1_tuowf")
+name = "Spy Rat"
+enemy_image = ExtResource("1_g6s77")
+scene_link = ""
+attack = 20
+defence = 0
+health = 50
+can_heal = false
+grid_hard = 2
+new_tile = ExtResource("2_d4t5p")

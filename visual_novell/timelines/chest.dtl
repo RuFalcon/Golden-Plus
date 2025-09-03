@@ -1,0 +1,16 @@
+[signal arg="choice_hide"]
+- Открыть сундук #id:b6
+	if {chests_prize} == "mana":
+		Ты получаешь +5 маны! #id:b7
+		[signal arg="mana"]
+	elif {chests_prize} == "nothing":
+		Ты ничего не получил #id:b8
+	elif {chests_prize} == "evil_chest":
+		А сундук-то оказался с сюрпризом... #id:b9
+		[signal arg="evil_chest"]
+		[end_timeline]
+- Не открывать #id:ba
+	Вы возвращаетесь на карту #id:bb
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

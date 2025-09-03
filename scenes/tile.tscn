@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://diw3vn2swale0"]
+
+[ext_resource type="Script" uid="uid://difhdgs2ujidi" path="res://scripts/tile.gd" id="1_d4vsg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8n0nf"]
+
+[node name="Tile" type="TextureButton"]
+material = SubResource("ShaderMaterial_8n0nf")
+custom_minimum_size = Vector2(200, 200)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -700.0
+offset_bottom = -1400.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("1_d4vsg")

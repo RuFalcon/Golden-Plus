@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0kqt31lojrj2"]
+
+[ext_resource type="Script" uid="uid://b1vpos1agajpr" path="res://scripts/room_button.gd" id="1_valy7"]
+
+[node name="RoomButton" type="TextureButton"]
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_default_cursor_shape = 2
+script = ExtResource("1_valy7")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

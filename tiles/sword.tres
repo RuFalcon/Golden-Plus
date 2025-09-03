@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://bn1yqd63k5tbw"]
+
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_03fg8"]
+[ext_resource type="Texture2D" uid="uid://bctmu206bakjj" path="res://sprites/weapons/tile_sword.png" id="1_rxixc"]
+
+[resource]
+script = ExtResource("1_03fg8")
+tile_type = 0
+front_image = ExtResource("1_rxixc")
+tile_name = "Меч"
+tile_label = "Атака +10"
+effect = 10
+mana_drain = 0

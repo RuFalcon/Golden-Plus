@@ -1,0 +1,22 @@
+key,ru,en
+attack_button,ЗАВЕРШИТЬ \nХОД,FINISH
+enemy_button,ХОД \nПРОТИВНИКА,ENEMY \nMOVE
+defend_effect,Защита +%s,Defend +%s
+health_effect,%s к здоровью,%s health
+mana_effect,%s к энергии,%s mana
+attack_effect,Атака на %s,Attack %s
+poison_effect,Отравление на %s,Poison %s
+turn_prize,+5 энергии и +15 здоровья,+5 mana and +15 health
+new_card,Новая карта,New Card
+click_card,Нажми на карту для замены,Click for a replacement
+victory_label,Победа!,Victory!
+skip_label,Или пропусти карту без замены,Or skip the card without replacing it
+skip_button,ПРОПУСТИТЬ,SKIP
+choose_path,Выбери путь!,Choose a path!
+game_over,Игра окончена,Game Over
+again,ЗАНОВО,AGAIN
+watch_ads,Получить +5 энергии за просмотр рекламы?,Get +5 energy for watching ads?
+success_ads,ПОЛУЧИТЬ,GET
+decline_ads,ОТКАЗАТЬСЯ,CANCEL
+start_title,Легенда о Золотом Плюсике,The Legend of the Golden Plus
+start_button,СТАРТ,START

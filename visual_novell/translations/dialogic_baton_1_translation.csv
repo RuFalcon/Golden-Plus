@@ -1,0 +1,15 @@
+keys,ru,en
+Text/1c/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/1d/text,Что весит больше: килограмм крошек или килограмм карамели?,Which weighs more: a kilogram of crumbs or a kilogram of caramel?
+Choice/1e/text,Килограмм крошек,A pound of crumbs
+Choice/1e/disabled_text,
+Text/1f/text,Неправильно!,Wrong!
+Choice/20/text,Килограмм карамели,A pound of caramel
+Choice/20/disabled_text,
+Text/21/text,Неправильно!,Wrong!
+Choice/22/text,Одинаково,Equally
+Choice/22/disabled_text,
+Text/23/text,Правильно,That's right
+Text/24/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/25/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/26/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”

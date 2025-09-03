@@ -1,0 +1,15 @@
+keys,ru,en
+Text/3d/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/3e/text,Если положить на весы горсть изюма и горсть орехов одинакового объёма, что будет тяжелее?,If you put a handful of raisins and a handful of nuts of equal volume on a scale, which will be heavier?
+Choice/3f/text,Изюм,Raisins
+Choice/3f/disabled_text,
+Text/40/text,Неправильно!,Wrong!
+Choice/41/text,Орехи,Nuts
+Choice/41/disabled_text,
+Text/42/text,Правильно,That's right
+Text/43/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/44/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/45/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/46/text,Они весят одинаково,They weigh the same
+Choice/46/disabled_text,
+Text/47/text,Неправильно!,Wrong!

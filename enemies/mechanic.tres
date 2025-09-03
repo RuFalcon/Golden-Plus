@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://ccb5ovnl3s475"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_74x7w"]
+[ext_resource type="Texture2D" uid="uid://d2nmdk08g5r2d" path="res://sprites/personas/mechanic.png" id="1_nbgab"]
+[ext_resource type="Resource" uid="uid://calp00ex82y84" path="res://tiles/gold_dagger.tres" id="2_8cxsy"]
+
+[resource]
+script = ExtResource("1_74x7w")
+name = ""
+enemy_image = ExtResource("1_nbgab")
+scene_link = ""
+attack = 20
+defence = 0
+health = 100
+can_heal = false
+grid_hard = 2
+new_tile = ExtResource("2_8cxsy")

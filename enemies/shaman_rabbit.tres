@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://b3lkpv76mvqqm"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_36my7"]
+[ext_resource type="Texture2D" uid="uid://dhktldhf0mumy" path="res://sprites/personas/shaman_rabbit.png" id="1_apm8y"]
+[ext_resource type="Resource" uid="uid://b7wefo4ru7tb1" path="res://tiles/armor.tres" id="2_2k575"]
+
+[resource]
+script = ExtResource("1_36my7")
+name = ""
+enemy_image = ExtResource("1_apm8y")
+scene_link = ""
+attack = 50
+defence = 30
+health = 160
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_2k575")

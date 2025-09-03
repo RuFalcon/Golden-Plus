@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://ygl7pb8pyujc"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_cxage"]
+[ext_resource type="Texture2D" uid="uid://dygidxe0sa3x2" path="res://sprites/personas/bat_wizard.png" id="1_da1tp"]
+[ext_resource type="Resource" uid="uid://cvbo5cp7uhtfa" path="res://tiles/gold_sword.tres" id="2_c6pyn"]
+
+[resource]
+script = ExtResource("1_cxage")
+name = ""
+enemy_image = ExtResource("1_da1tp")
+scene_link = ""
+attack = 60
+defence = 30
+health = 180
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_c6pyn")

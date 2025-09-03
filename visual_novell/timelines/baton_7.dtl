@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:95
+foorgon: Какой кусочек сыра легче растереть\: твёрдый или мягкий? #id:96
+- Мягкий кусочек #id:97
+	foorgon: Неправильно! #id:98
+- Твёрдый кусочек #id:99
+	foorgon: Правильно #id:9a
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:9b
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:9c
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:9d
+	leave foorgon
+	leave cookie
+- Они растираются одинаково #id:9e
+	foorgon: Неправильно! #id:9f
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

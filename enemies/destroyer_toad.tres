@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cacqpuahi4aex"]
+
+[ext_resource type="Texture2D" uid="uid://bnk1jt08cuad3" path="res://sprites/personas/destroyer_toad.png" id="1_e4yoh"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_ykhmy"]
+[ext_resource type="Resource" uid="uid://dodx5vwxfq0ht" path="res://tiles/gold_helmet.tres" id="2_yjw7l"]
+
+[resource]
+script = ExtResource("1_ykhmy")
+name = ""
+enemy_image = ExtResource("1_e4yoh")
+scene_link = ""
+attack = 80
+defence = 30
+health = 250
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_yjw7l")

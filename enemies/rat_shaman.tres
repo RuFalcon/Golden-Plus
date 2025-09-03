@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://b4oermy2y3psj"]
+
+[ext_resource type="Texture2D" uid="uid://ed0bk5m7ufjy" path="res://sprites/personas/rat_shaman.png" id="1_5iu6l"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_ye1gv"]
+[ext_resource type="Resource" uid="uid://bcflmemfuathi" path="res://tiles/gold_shield.tres" id="2_cde5l"]
+
+[resource]
+script = ExtResource("1_ye1gv")
+name = ""
+enemy_image = ExtResource("1_5iu6l")
+scene_link = ""
+attack = 65
+defence = 30
+health = 180
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_cde5l")

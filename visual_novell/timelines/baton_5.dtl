@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:7f
+foorgon: Что быстрее остынет после выпечки\: большой пирог или маленькие пирожки? #id:80
+- Маленькие пирожки #id:81
+	foorgon: Правильно #id:82
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:83
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:84
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:85
+	leave foorgon
+	leave cookie
+- Большой пирог #id:86
+	foorgon: Неправильно! #id:87
+- Они остынут одновременно #id:88
+	foorgon: Неправильно! #id:89
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

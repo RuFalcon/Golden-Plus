@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:5e
+foorgon: Какая крошка быстрее растает\: печенная из муки или сделанная из шоколада? #id:5f
+- Печенка из муки #id:60
+	foorgon: Неправильно! #id:61
+- Шоколадная крошка #id:62
+	foorgon: Правильно #id:63
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:64
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:65
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:66
+	leave foorgon
+	leave cookie
+- Они растают одинаково #id:67
+	foorgon: Неправильно! #id:68
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cq3wxqby0cndl"]
+
+[ext_resource type="Texture2D" uid="uid://ca84gen7o5156" path="res://sprites/personas/marshmallow_berserker.png" id="1_1gkgp"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_rfytr"]
+[ext_resource type="Resource" uid="uid://dg7e58avnfu1t" path="res://tiles/vampire.tres" id="2_shgd7"]
+
+[resource]
+script = ExtResource("1_rfytr")
+name = ""
+enemy_image = ExtResource("1_1gkgp")
+scene_link = ""
+attack = 80
+defence = 20
+health = 200
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_shgd7")

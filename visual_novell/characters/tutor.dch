@@ -1,0 +1,47 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+"_translation_id": "128",
+"color": Color(1, 1, 1, 1),
+"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+"default_portrait": "tutor1",
+"description": "",
+"display_name": "tutor",
+"mirror": false,
+"nicknames": [""],
+"offset": Vector2(0, 0),
+"portraits": {
+"tutor1": {
+"export_overrides": {
+"image": "\"res://sprites/dialogs/Tutor1.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -350),
+"scale": 0.2,
+"scene": ""
+},
+"tutor2": {
+"export_overrides": {
+"image": "\"res://sprites/dialogs/Tutor2.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -350),
+"scale": 0.2,
+"scene": ""
+},
+"tutor3": {
+"export_overrides": {
+"image": "\"res://sprites/dialogs/Tutor3.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -350),
+"scale": 0.2,
+"scene": ""
+}
+},
+"scale": 1.0
+}

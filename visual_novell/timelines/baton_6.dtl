@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:8a
+foorgon: Какая конфета дольше сохранит форму\: шоколадная или желейная? #id:8b
+- Желейная конфета #id:8c
+	foorgon: Неправильно! #id:8d
+- Шоколадная конфета #id:8e
+	foorgon: Правильно #id:8f
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:90
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:91
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:92
+	leave foorgon
+	leave cookie
+- Они сохранят форму одинаково #id:93
+	foorgon: Неправильно! #id:94
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

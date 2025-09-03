@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://djxxtp5pdgocf"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_ajya8"]
+[ext_resource type="Texture2D" uid="uid://bw7j7pk67xiv7" path="res://sprites/personas/zombie_lollipop.png" id="1_gah5r"]
+[ext_resource type="Resource" uid="uid://t35imc21q8ym" path="res://tiles/wand.tres" id="2_38x0g"]
+
+[resource]
+script = ExtResource("1_ajya8")
+name = ""
+enemy_image = ExtResource("1_gah5r")
+scene_link = ""
+attack = 35
+defence = 0
+health = 100
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_38x0g")

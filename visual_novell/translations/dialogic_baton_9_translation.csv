@@ -1,0 +1,15 @@
+keys,ru,en
+Text/ab/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/ac/text,Какой кусочек легче сломать: имбирный пряник или миндальное печенье?,Which bite is easier to break: a gingerbread or an almond cookie?
+Choice/ad/text,Имбирный пряник,Gingerbread
+Choice/ad/disabled_text,
+Text/ae/text,Неправильно!,Wrong!
+Choice/af/text,Миндальное печенье,Almond cookie
+Choice/af/disabled_text,
+Text/b0/text,Правильно,That's right
+Text/b1/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/b2/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/b3/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/b4/text,Они одинаково ломаются,They break the same way
+Choice/b4/disabled_text,
+Text/b5/text,Неправильно!,Wrong!

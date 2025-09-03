@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:ab
+foorgon: Какой кусочек легче сломать\: имбирный пряник или миндальное печенье? #id:ac
+- Имбирный пряник #id:ad
+	foorgon: Неправильно! #id:ae
+- Миндальное печенье #id:af
+	foorgon: Правильно #id:b0
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:b1
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:b2
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:b3
+	leave foorgon
+	leave cookie
+- Они одинаково ломаются #id:b4
+	foorgon: Неправильно! #id:b5
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

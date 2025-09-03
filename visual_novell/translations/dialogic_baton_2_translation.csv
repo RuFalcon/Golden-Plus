@@ -1,0 +1,15 @@
+keys,ru,en
+Text/5e/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/5f/text,Какая крошка быстрее растает: печенная из муки или сделанная из шоколада?,Which sprinkle will melt faster: one baked from flour or one made from chocolate?
+Choice/60/text,Печенка из муки,Baked from flour
+Choice/60/disabled_text,
+Text/61/text,Неправильно!,Wrong!
+Choice/62/text,Шоколадная крошка,Chocolate chips
+Choice/62/disabled_text,
+Text/63/text,Правильно,That's right
+Text/64/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/65/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/66/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/67/text,Они растают одинаково,They'll melt the same way
+Choice/67/disabled_text,
+Text/68/text,Неправильно!,Wrong!

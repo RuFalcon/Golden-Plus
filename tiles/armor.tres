@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://b7wefo4ru7tb1"]
+
+[ext_resource type="Texture2D" uid="uid://14146y3qhxaq" path="res://sprites/weapons/tile_armor.png" id="1_4petn"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_jyacw"]
+
+[resource]
+script = ExtResource("1_jyacw")
+tile_type = 1
+front_image = ExtResource("1_4petn")
+tile_name = "Кираса"
+tile_label = "Защита +30"
+effect = 30
+mana_drain = 0

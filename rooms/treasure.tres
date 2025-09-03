@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Room" load_steps=3 format=3 uid="uid://bonsddjw11fx5"]
+
+[ext_resource type="Script" uid="uid://dyyrskg1qg32s" path="res://scripts/room.gd" id="1_x34tc"]
+[ext_resource type="Texture2D" uid="uid://dk6esfvrxflju" path="res://sprites/rooms/chest.png" id="1_y7qt2"]
+
+[resource]
+script = ExtResource("1_x34tc")
+type = 1
+image = ExtResource("1_y7qt2")
+next_rooms = Array[ExtResource("1_x34tc")]([])

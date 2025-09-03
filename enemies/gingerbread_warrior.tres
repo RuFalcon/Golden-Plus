@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://u71cj36uy6yp"]
+
+[ext_resource type="Texture2D" uid="uid://38eip2f0kbre" path="res://sprites/personas/gingerbread_warrior.png" id="1_77iw1"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_d3cp5"]
+[ext_resource type="Resource" uid="uid://0lvtc30pv2t2" path="res://tiles/gold_armor.tres" id="2_oke8r"]
+
+[resource]
+script = ExtResource("1_d3cp5")
+name = ""
+enemy_image = ExtResource("1_77iw1")
+scene_link = ""
+attack = 80
+defence = 40
+health = 250
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_oke8r")

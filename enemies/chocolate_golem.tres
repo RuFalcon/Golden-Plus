@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://lv8e5daqtrq0"]
+
+[ext_resource type="Texture2D" uid="uid://bm7lxv1uritoq" path="res://sprites/personas/chocolate_golem.png" id="1_7nysj"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_tjsw7"]
+[ext_resource type="Resource" uid="uid://dodx5vwxfq0ht" path="res://tiles/gold_helmet.tres" id="2_f61b5"]
+
+[resource]
+script = ExtResource("1_tjsw7")
+name = ""
+enemy_image = ExtResource("1_7nysj")
+scene_link = ""
+attack = 80
+defence = 30
+health = 250
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_f61b5")

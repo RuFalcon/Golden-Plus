@@ -1,0 +1,15 @@
+keys,ru,en
+Text/7f/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/80/text,Что быстрее остынет после выпечки: большой пирог или маленькие пирожки?,Which cools faster after baking: the big pie or the small pies?
+Choice/81/text,Маленькие пирожки,Small pies
+Choice/81/disabled_text,
+Text/82/text,Правильно,That's right
+Text/83/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/84/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/85/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/86/text,Большой пирог,The big pie
+Choice/86/disabled_text,
+Text/87/text,Неправильно!,Wrong!
+Choice/88/text,Они остынут одновременно,They'll cool down at the same time
+Choice/88/disabled_text,
+Text/89/text,Неправильно!,Wrong!

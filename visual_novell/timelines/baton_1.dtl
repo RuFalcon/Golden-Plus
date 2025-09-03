@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:1c
+foorgon: Что весит больше\: килограмм крошек или килограмм карамели? #id:1d
+- Килограмм крошек #id:1e
+	foorgon: Неправильно! #id:1f
+- Килограмм карамели #id:20
+	foorgon: Неправильно! #id:21
+- Одинаково #id:22
+	foorgon: Правильно #id:23
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:24
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:25
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:26
+	leave foorgon
+	leave cookie
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://de76nswnak3by"]
+
+[ext_resource type="Texture2D" uid="uid://bnjtcouh5668t" path="res://sprites/weapons/tile_poison.png" id="1_kfsve"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_u4nua"]
+
+[resource]
+script = ExtResource("1_u4nua")
+tile_type = 4
+front_image = ExtResource("1_kfsve")
+tile_name = "Отрава"
+tile_label = "Яд +10"
+effect = 10
+mana_drain = 0

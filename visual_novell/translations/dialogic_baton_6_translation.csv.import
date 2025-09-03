@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ns52dkxhhqoh"
+
+[deps]
+
+files=["res://visual_novell/translations/dialogic_baton_6_translation.ru.translation", "res://visual_novell/translations/dialogic_baton_6_translation.en.translation"]
+
+source_file="res://visual_novell/translations/dialogic_baton_6_translation.csv"
+dest_files=["res://visual_novell/translations/dialogic_baton_6_translation.ru.translation", "res://visual_novell/translations/dialogic_baton_6_translation.en.translation"]
+
+[params]
+
+compress=true
+delimiter=0

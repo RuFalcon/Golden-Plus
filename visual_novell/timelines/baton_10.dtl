@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:27
+foorgon: В одной миске тёплое молоко, в другой холодное. В какой печенье размокнет быстрее? #id:28
+- В тёплом молоке #id:29
+	foorgon: Правильно #id:2a
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:2b
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:2c
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:2d
+	leave foorgon
+	leave cookie
+- В холодном молоке #id:2e
+	foorgon: Неправильно! #id:2f
+- Одинаково быстро #id:30
+	foorgon: Неправильно! #id:31
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

@@ -1,0 +1,15 @@
+keys,ru,en
+Text/a0/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/a1/text,Что дольше останется свежим: пирог в холодильнике или пирог на столе?,Which stays fresh longer: the pie in the fridge or the pie on the table?
+Choice/a2/text,На столе,On the table
+Choice/a2/disabled_text,
+Text/a3/text,Неправильно!,Wrong!
+Choice/a4/text,В холодильнике,In the fridge
+Choice/a4/disabled_text,
+Text/a5/text,Правильно,That's right
+Text/a6/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/a7/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/a8/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/a9/text,Одинаково,Equally
+Choice/a9/disabled_text,
+Text/aa/text,Неправильно!,Wrong!

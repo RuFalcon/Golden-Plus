@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://bpntm0x6s2n8g"]
+
+[ext_resource type="Texture2D" uid="uid://bkakwvbq6uv7r" path="res://sprites/weapons/tile_helmet.png" id="1_f5aqv"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_flpca"]
+
+[resource]
+script = ExtResource("1_flpca")
+tile_type = 1
+front_image = ExtResource("1_f5aqv")
+tile_name = "Шлем"
+tile_label = "Защита +25"
+effect = 25
+mana_drain = 0

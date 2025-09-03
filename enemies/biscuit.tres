@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cp48sbu8bc3j4"]
+
+[ext_resource type="Texture2D" uid="uid://iqp0x2o5yned" path="res://sprites/personas/biscuit.png" id="1_1tk8e"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_ocm74"]
+[ext_resource type="Resource" uid="uid://bvgf5uqxx3yer" path="res://tiles/golden_bow.tres" id="2_200jp"]
+
+[resource]
+script = ExtResource("1_ocm74")
+name = "Biscuit"
+enemy_image = ExtResource("1_1tk8e")
+scene_link = ""
+attack = 40
+defence = 10
+health = 145
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_200jp")

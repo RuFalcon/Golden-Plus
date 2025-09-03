@@ -1,0 +1,15 @@
+keys,ru,en
+Text/32/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/33/text,Что быстрее застынет: взбитые сливки или заварной крем?,Which will solidify faster: whipped cream or custard?
+Choice/34/text,Заварной крем,Whipped cream
+Choice/34/disabled_text,
+Text/35/text,Правильно,That's right
+Text/36/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/37/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/38/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/39/text,Взбитые сливки,Custard
+Choice/39/disabled_text,
+Text/3a/text,Неправильно!,Wrong!
+Choice/3b/text,Они застынут одновременно,They'll freeze at the same time
+Choice/3b/disabled_text,
+Text/3c/text,Неправильно!,Wrong!

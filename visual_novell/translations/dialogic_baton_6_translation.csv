@@ -1,0 +1,15 @@
+keys,ru,en
+Text/8a/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/8b/text,Какая конфета дольше сохранит форму: шоколадная или желейная?,Which candy will keep its shape longer: chocolate or jelly candy?
+Choice/8c/text,Желейная конфета,Jelly candy
+Choice/8c/disabled_text,
+Text/8d/text,Неправильно!,Wrong!
+Choice/8e/text,Шоколадная конфета,Chocolate candy
+Choice/8e/disabled_text,
+Text/8f/text,Правильно,That's right
+Text/90/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/91/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/92/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/93/text,Они сохранят форму одинаково,They'll keep their shape the same
+Choice/93/disabled_text,
+Text/94/text,Неправильно!,Wrong!

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://t35imc21q8ym"]
+
+[ext_resource type="Texture2D" uid="uid://cnuhwr2nebsoe" path="res://sprites/weapons/tile_wand.png" id="1_6e2sb"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_ungo3"]
+
+[resource]
+script = ExtResource("1_ungo3")
+tile_type = 0
+front_image = ExtResource("1_6e2sb")
+tile_name = "Волшебная палочка"
+tile_label = "Атака +30"
+effect = 30
+mana_drain = 1

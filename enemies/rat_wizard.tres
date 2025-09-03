@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://coitljgrxg5tg"]
+
+[ext_resource type="Texture2D" uid="uid://dxp3ahf5rclu8" path="res://sprites/personas/rat_wizard.png" id="1_yggfs"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_yt4we"]
+[ext_resource type="Resource" uid="uid://bpntm0x6s2n8g" path="res://tiles/helmet.tres" id="2_61ru7"]
+
+[resource]
+script = ExtResource("1_yt4we")
+name = ""
+enemy_image = ExtResource("1_yggfs")
+scene_link = ""
+attack = 35
+defence = 10
+health = 100
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_61ru7")

@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:69
+foorgon: Что громче упадет на пол\: мармеладный медведь или сухарь? #id:6a
+- Сухарь #id:6b
+	foorgon: Правильно #id:6c
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:6d
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:6e
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:6f
+	leave foorgon
+	leave cookie
+- Мармеладный медведь #id:70
+	foorgon: Неправильно! #id:71
+- Они упадут одинаково тихо #id:72
+	foorgon: Неправильно! #id:73
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

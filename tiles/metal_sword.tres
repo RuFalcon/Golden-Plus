@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://d1y3s7530hxja"]
+
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_brl5l"]
+[ext_resource type="Texture2D" uid="uid://dfvg4gu2t37qa" path="res://sprites/weapons/tile_metal_sword.png" id="1_ygxua"]
+
+[resource]
+script = ExtResource("1_brl5l")
+tile_type = 0
+front_image = ExtResource("1_ygxua")
+tile_name = "Железный меч"
+tile_label = "Атака +45"
+effect = 45
+mana_drain = 0

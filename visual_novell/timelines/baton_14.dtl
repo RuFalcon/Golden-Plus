@@ -1,0 +1,23 @@
+[signal arg="choice_hide"]
+join cookie left
+join foorgon right
+Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке. #id:53
+foorgon: Что быстрее растворится в чае\: сахар или мёд? #id:54
+- Мёд #id:55
+	foorgon: Правильно #id:56
+	if {baton_prize} == "mana":
+		[signal arg="mana"]
+		Ты получаешь +5 энергии! #id:57
+	elif {baton_prize} == "heal":
+		[signal arg="heal"]
+		Ты полностью восстанавливаешь здоровье! #id:58
+		foorgon: Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой. #id:59
+	leave foorgon
+	leave cookie
+- Сахар #id:5a
+	foorgon: Неправильно! #id:5b
+- Они растворятся одинаково #id:5c
+	foorgon: Неправильно! #id:5d
+[signal arg="next_turn"]
+[signal arg="choice_show"]
+[end_timeline]

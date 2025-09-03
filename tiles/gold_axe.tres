@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://dvyj0d3uj7kpu"]
+
+[ext_resource type="Texture2D" uid="uid://c4dijno7dyhff" path="res://sprites/weapons/tile_gold_axe.png" id="1_3xxww"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_7gbg5"]
+
+[resource]
+script = ExtResource("1_7gbg5")
+tile_type = 0
+front_image = ExtResource("1_3xxww")
+tile_name = "Золотой топор"
+tile_label = "Атака +45"
+effect = 45
+mana_drain = 1

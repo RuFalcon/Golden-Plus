@@ -1,0 +1,974 @@
+[gd_scene load_steps=90 format=3 uid="uid://dxkqsjpsaljqu"]
+
+[ext_resource type="Script" uid="uid://v6ule0kvgcd1" path="res://scripts/battle_scene.gd" id="1_32j3c"]
+[ext_resource type="Texture2D" uid="uid://dl5afo7dlhxbx" path="res://sprites/backgrounds/background.jpg" id="1_unstk"]
+[ext_resource type="Texture2D" uid="uid://cuag67ti6xdf8" path="res://sprites/personas/king_cookie.png" id="2_c64rl"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="2_q80xt"]
+[ext_resource type="Resource" uid="uid://bn1yqd63k5tbw" path="res://tiles/sword.tres" id="3_pvx8d"]
+[ext_resource type="Resource" uid="uid://b2n8qde3hgvvv" path="res://tiles/shield.tres" id="4_q3ngo"]
+[ext_resource type="Texture2D" uid="uid://fncueerdkrad" path="res://sprites/personas/cookie.png" id="4_si1rq"]
+[ext_resource type="Resource" uid="uid://driddrr47k4wg" path="res://tiles/health.tres" id="5_x41jr"]
+[ext_resource type="Resource" uid="uid://bded0fhq6yvqv" path="res://tiles/Mana.tres" id="6_okefe"]
+[ext_resource type="Resource" uid="uid://bpdukfrhckbn5" path="res://tiles/axe.tres" id="7_u63l8"]
+[ext_resource type="Resource" uid="uid://6c3b62s2fh8q" path="res://tiles/x2.tres" id="8_bchr4"]
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="9_10evm"]
+[ext_resource type="Resource" uid="uid://dvbxdghharood" path="res://enemies/hardtack.tres" id="10_gqogk"]
+[ext_resource type="Resource" uid="uid://j6o0gxdemlpl" path="res://enemies/crumbs.tres" id="11_cpm2m"]
+[ext_resource type="Resource" uid="uid://cev6x4sj2syj5" path="res://enemies/slug.tres" id="12_hlsrq"]
+[ext_resource type="Texture2D" uid="uid://bco8e6e3ppqni" path="res://sprites/GreenButton.png" id="13_81gjr"]
+[ext_resource type="Resource" uid="uid://dxb5kqnjldmrj" path="res://enemies/rattlesnake.tres" id="13_klut5"]
+[ext_resource type="Resource" uid="uid://b1oi2ykl047wq" path="res://enemies/spy_rat.tres" id="13_pw1cy"]
+[ext_resource type="Resource" uid="uid://cb8t3gs0ehxn1" path="res://enemies/crusher.tres" id="14_27ddj"]
+[ext_resource type="Resource" uid="uid://dp83kwrabjs6e" path="res://enemies/sticky.tres" id="15_igtb8"]
+[ext_resource type="Resource" uid="uid://j5aae5af7bds" path="res://enemies/rat_scout.tres" id="15_rwopv"]
+[ext_resource type="Resource" uid="uid://bicodwgcb60sf" path="res://enemies/scramble.tres" id="16_65gw1"]
+[ext_resource type="Resource" uid="uid://cefb6yr3pww02" path="res://enemies/pyromancer.tres" id="17_1qmhf"]
+[ext_resource type="Resource" uid="uid://ccb5ovnl3s475" path="res://enemies/mechanic.tres" id="17_m4e1j"]
+[ext_resource type="Resource" uid="uid://bvqufuq31q2oi" path="res://enemies/cheese.tres" id="18_t68nv"]
+[ext_resource type="Resource" uid="uid://ciwvosnx8gftj" path="res://enemies/rat _king.tres" id="19_jy02u"]
+[ext_resource type="Resource" uid="uid://du603y5vrnwne" path="res://enemies/remodel_goblin.tres" id="19_woqn5"]
+[ext_resource type="Resource" uid="uid://dqhf6l3b3styb" path="res://enemies/caramel_vampire_bat.tres" id="20_u1hbp"]
+[ext_resource type="Resource" uid="uid://cxngdgoy87ioj" path="res://enemies/marmelade_zombie.tres" id="21_dl8cm"]
+[ext_resource type="Shader" uid="uid://c88reex1cdgc5" path="res://shaders/battle_scene.gdshader" id="21_jh2l1"]
+[ext_resource type="Resource" uid="uid://dp215hrdcteqj" path="res://enemies/gelatinous_guardian.tres" id="22_gs7bi"]
+[ext_resource type="Resource" uid="uid://dr0fqij8aky6g" path="res://enemies/weaponsmith.tres" id="23_dsnk6"]
+[ext_resource type="Resource" uid="uid://bkx0fclhee5gd" path="res://enemies/zombie_marshmallow.tres" id="24_62xnc"]
+[ext_resource type="Resource" uid="uid://djxxtp5pdgocf" path="res://enemies/zombie_lollipop.tres" id="25_faeo5"]
+[ext_resource type="AudioStream" uid="uid://duy1ixk5reqdn" path="res://sound/click.wav" id="25_t3okm"]
+[ext_resource type="AudioStream" uid="uid://bna3h04lwlh6s" path="res://sound/punch.mp3" id="26_c55wv"]
+[ext_resource type="Resource" uid="uid://coitljgrxg5tg" path="res://enemies/rat_wizard.tres" id="27_jmyiv"]
+[ext_resource type="AudioStream" uid="uid://dnlal71v2sy1p" path="res://sound/shield-block-shortsword-143940.mp3" id="28_d8juv"]
+[ext_resource type="AudioStream" uid="uid://dxogouqgwkbqn" path="res://sound/The Cookie Duel.mp3" id="28_svjnu"]
+[ext_resource type="AudioStream" uid="uid://ckm4ig2jvuyj4" path="res://sound/085594_potion-35983.mp3" id="29_fse6i"]
+[ext_resource type="Resource" uid="uid://cp48sbu8bc3j4" path="res://enemies/biscuit.tres" id="29_nwg21"]
+[ext_resource type="Resource" uid="uid://c1b784k3fen05" path="res://enemies/cyborg.tres" id="30_26j82"]
+[ext_resource type="Script" uid="uid://jhhrbo21h4ny" path="res://scripts/camera_shake.gd" id="31_44sbw"]
+[ext_resource type="Resource" uid="uid://dmptjx7jkb2sw" path="res://enemies/werewolf.tres" id="31_r5hls"]
+[ext_resource type="Resource" uid="uid://d2bnsjnrhevbx" path="res://enemies/crossbowman_rat.tres" id="32_li5gh"]
+[ext_resource type="Resource" uid="uid://chowifr1ivw5p" path="res://enemies/ghost.tres" id="33_jo6ma"]
+[ext_resource type="Resource" uid="uid://cv3bhfbxa7krw" path="res://enemies/carrot_rabbit.tres" id="34_k8npf"]
+[ext_resource type="Resource" uid="uid://dfwpm3ylraa5r" path="res://enemies/healer.tres" id="35_viyhd"]
+[ext_resource type="Resource" uid="uid://bh4v28xwgcs4q" path="res://enemies/toad_sorceress.tres" id="36_vv4cx"]
+[ext_resource type="Resource" uid="uid://b3lkpv76mvqqm" path="res://enemies/shaman_rabbit.tres" id="37_pjkee"]
+[ext_resource type="Resource" uid="uid://bf3mpgaoqsgm5" path="res://enemies/jam_mutant.tres" id="38_lldbr"]
+[ext_resource type="Resource" uid="uid://cbp2vnimxj07s" path="res://enemies/chocolate_zombie.tres" id="39_7vspl"]
+[ext_resource type="Resource" uid="uid://gf7rteglx1o0" path="res://enemies/chocolate_bat.tres" id="40_qa6t3"]
+[ext_resource type="Resource" uid="uid://ygl7pb8pyujc" path="res://enemies/bat_wizard.tres" id="41_wsye0"]
+[ext_resource type="Resource" uid="uid://ec68uhhd1di4" path="res://enemies/necromancer.tres" id="42_no37p"]
+[ext_resource type="Resource" uid="uid://b4oermy2y3psj" path="res://enemies/rat_shaman.tres" id="43_k4p6m"]
+[ext_resource type="Resource" uid="uid://d0bera5v83ai0" path="res://enemies/metamorph.tres" id="44_nuagp"]
+[ext_resource type="Resource" uid="uid://d1cvjf8qurwqw" path="res://enemies/caramel_monster.tres" id="45_cfsn3"]
+[ext_resource type="Resource" uid="uid://dxwixkpc8keae" path="res://enemies/praline_warrior.tres" id="46_fiox2"]
+[ext_resource type="Resource" uid="uid://cxwi8gxlxup7o" path="res://enemies/rum_baba.tres" id="47_oc5n6"]
+[ext_resource type="Resource" uid="uid://lv8e5daqtrq0" path="res://enemies/chocolate_golem.tres" id="48_rpc1f"]
+[ext_resource type="Resource" uid="uid://cacqpuahi4aex" path="res://enemies/destroyer_toad.tres" id="49_cdcjf"]
+[ext_resource type="Resource" uid="uid://n3kuk5p8nul7" path="res://enemies/executioner.tres" id="51_1jbbk"]
+[ext_resource type="Resource" uid="uid://f1qg4ckfweyh" path="res://enemies/zombie_souffle.tres" id="52_8balg"]
+[ext_resource type="Resource" uid="uid://cq3wxqby0cndl" path="res://enemies/marshmallow_berserker.tres" id="53_tx7t1"]
+[ext_resource type="Resource" uid="uid://bhpf72td2mmty" path="res://enemies/gummy_heavyweight.tres" id="54_sdlbb"]
+[ext_resource type="Resource" uid="uid://u71cj36uy6yp" path="res://enemies/gingerbread_warrior.tres" id="55_wk2ie"]
+[ext_resource type="Resource" uid="uid://vada5033u14e" path="res://enemies/berserker_rat.tres" id="56_mlw8a"]
+[ext_resource type="Resource" uid="uid://b02i16xd6d7os" path="res://enemies/poison_killer_toad.tres" id="57_xegv4"]
+[ext_resource type="Texture2D" uid="uid://boagjhm8q5pnb" path="res://sprites/HeartBackground.png" id="60_1co3j"]
+[ext_resource type="Texture2D" uid="uid://dbde5klwt0jvj" path="res://sprites/HeartForeground.png" id="61_0lemg"]
+[ext_resource type="Texture2D" uid="uid://c7g5iimjsu5aj" path="res://sprites/Heart.png" id="62_jv8xq"]
+[ext_resource type="Texture2D" uid="uid://dyng1cv4nefgb" path="res://sprites/weapons/attack_icon.png" id="64_j0wsv"]
+[ext_resource type="Texture2D" uid="uid://dxsupj8yk4yas" path="res://sprites/weapons/defence_icon.png" id="65_t5r4p"]
+[ext_resource type="Texture2D" uid="uid://bknewy55uat12" path="res://sprites/ManaBarEmpty.png" id="66_5bo5c"]
+[ext_resource type="Texture2D" uid="uid://da4fjpmd65xsg" path="res://sprites/ManaBar.png" id="67_l8b7j"]
+[ext_resource type="Texture2D" uid="uid://dqwc6nh0iincs" path="res://sprites/ManaEllips.png" id="69_h7md4"]
+[ext_resource type="AudioStream" uid="uid://0llt7ult2anr" path="res://sound/poison.wav" id="71_21vn4"]
+[ext_resource type="AudioStream" uid="uid://cdyftai4md53o" path="res://sound/fail.mp3" id="72_xvi21"]
+[ext_resource type="AudioStream" uid="uid://buq68g2nc3s1v" path="res://sound/horror-scary-vampire-hiss-01-256960.mp3" id="79_1dhok"]
+[ext_resource type="Texture2D" uid="uid://bh80rwwqovd47" path="res://sprites/RedButton.png" id="79_hauif"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l28jl"]
+shader = ExtResource("21_jh2l1")
+shader_parameter/active = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p8n16"]
+shader = ExtResource("21_jh2l1")
+shader_parameter/active = false
+
+[sub_resource type="Animation" id="Animation_6fj6l"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("EnemyContainer/EnemyImage:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("EnemyContainer/EnemyImage:material:shader_parameter/active")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerContainer/PlayerImage:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PlayerContainer/PlayerImage:material:shader_parameter/active")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Mana:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("EnemyContainer/EnemyImage/DamageNumber:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(152, 115)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("EnemyContainer/EnemyImage/DamageNumber:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("AnimationShield:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(354, 1277)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("AnimationShield:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_ew8yf"]
+resource_name = "defence_animation"
+length = 0.4
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationShield:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(377, 1306), Vector2(377, 992), Vector2(377, 1306)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimationShield:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_noyoj"]
+resource_name = "enemy_hurt"
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("EnemyContainer/EnemyImage:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.174533, 0.174533, -0.0872665, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("EnemyContainer/EnemyImage:material:shader_parameter/active")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("EnemyContainer/EnemyImage/DamageNumber:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(152, 115), Vector2(152, -50), Vector2(152, 115)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("EnemyContainer/EnemyImage/DamageNumber:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(2, 2), Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="Animation" id="Animation_ox7bh"]
+resource_name = "mana_circle"
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mana:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 3.14159, 6.28319]
+}
+
+[sub_resource type="Animation" id="Animation_jr4td"]
+resource_name = "player_hurt"
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PlayerContainer/PlayerImage:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.174533, 0.174533, -0.0872665, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PlayerContainer/PlayerImage:material:shader_parameter/active")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerContainer/PlayerImage/PlayerDamageNumber:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(152, 115), Vector2(152, -50), Vector2(152, 115)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PlayerContainer/PlayerImage/PlayerDamageNumber:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(2, 2), Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pl8yj"]
+_data = {
+&"RESET": SubResource("Animation_6fj6l"),
+&"defence_animation": SubResource("Animation_ew8yf"),
+&"enemy_hurt": SubResource("Animation_noyoj"),
+&"mana_circle": SubResource("Animation_ox7bh"),
+&"player_hurt": SubResource("Animation_jr4td")
+}
+
+[node name="BattleScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_32j3c")
+tile_resources = Array[ExtResource("2_q80xt")]([ExtResource("3_pvx8d"), ExtResource("4_q3ngo"), ExtResource("5_x41jr"), ExtResource("6_okefe"), ExtResource("7_u63l8"), ExtResource("8_bchr4")])
+enemies = Array[ExtResource("9_10evm")]([ExtResource("10_gqogk"), ExtResource("11_cpm2m"), ExtResource("12_hlsrq"), ExtResource("13_pw1cy"), ExtResource("13_klut5"), ExtResource("15_rwopv"), ExtResource("14_27ddj"), ExtResource("17_m4e1j"), ExtResource("15_igtb8"), ExtResource("19_woqn5"), ExtResource("20_u1hbp"), ExtResource("21_dl8cm"), ExtResource("22_gs7bi"), ExtResource("23_dsnk6"), ExtResource("24_62xnc"), ExtResource("25_faeo5"), ExtResource("17_1qmhf"), ExtResource("27_jmyiv"), ExtResource("16_65gw1"), ExtResource("29_nwg21"), ExtResource("30_26j82"), ExtResource("31_r5hls"), ExtResource("32_li5gh"), ExtResource("33_jo6ma"), ExtResource("34_k8npf"), ExtResource("35_viyhd"), ExtResource("36_vv4cx"), ExtResource("37_pjkee"), ExtResource("38_lldbr"), ExtResource("39_7vspl"), ExtResource("40_qa6t3"), ExtResource("41_wsye0"), ExtResource("42_no37p"), ExtResource("43_k4p6m"), ExtResource("44_nuagp"), ExtResource("45_cfsn3"), ExtResource("46_fiox2"), ExtResource("47_oc5n6"), ExtResource("48_rpc1f"), ExtResource("49_cdcjf"), ExtResource("18_t68nv"), ExtResource("51_1jbbk"), ExtResource("52_8balg"), ExtResource("53_tx7t1"), ExtResource("54_sdlbb"), ExtResource("55_wk2ie"), ExtResource("56_mlw8a"), ExtResource("57_xegv4"), ExtResource("19_jy02u")])
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_unstk")
+
+[node name="EnemyContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -180.0
+offset_top = 24.0
+offset_right = 180.0
+offset_bottom = 415.0
+grow_horizontal = 2
+theme_override_constants/separation = 4
+
+[node name="EnemyBar" type="TextureProgressBar" parent="EnemyContainer"]
+layout_mode = 2
+value = 100.0
+texture_under = ExtResource("60_1co3j")
+texture_progress = ExtResource("61_0lemg")
+
+[node name="EnemyHeart" type="TextureRect" parent="EnemyContainer/EnemyBar"]
+layout_mode = 1
+offset_left = -43.0
+offset_top = -15.0
+offset_right = 120.0
+offset_bottom = 127.0
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("62_jv8xq")
+
+[node name="EnemyBarLabel" type="Label" parent="EnemyContainer/EnemyBar/EnemyHeart"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnemyImage" type="TextureRect" parent="EnemyContainer"]
+material = SubResource("ShaderMaterial_l28jl")
+layout_mode = 2
+texture = ExtResource("2_c64rl")
+
+[node name="AttackParams" type="TextureRect" parent="EnemyContainer/EnemyImage"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -78.0
+offset_top = -131.0
+offset_right = 122.0
+offset_bottom = 69.0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("64_j0wsv")
+
+[node name="EnemyAttackLabel" type="Label" parent="EnemyContainer/EnemyImage/AttackParams"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 0.996078, 1)
+theme_override_font_sizes/font_size = 80
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DefenceParams" type="TextureRect" parent="EnemyContainer/EnemyImage"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -122.0
+offset_top = -131.0
+offset_right = 78.0
+offset_bottom = 69.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("65_t5r4p")
+
+[node name="EnemyDefenceLabel" type="Label" parent="EnemyContainer/EnemyImage/DefenceParams"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 80
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="DamageNumber" type="Label" parent="EnemyContainer/EnemyImage"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 115.0
+offset_right = 212.0
+offset_bottom = 202.0
+scale = Vector2(1e-05, 1e-05)
+pivot_offset = Vector2(20, 45)
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 64
+text = "5"
+
+[node name="EnemyInfo" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -340.0
+offset_right = 400.0
+offset_bottom = -310.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerInfo" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = 315.0
+offset_right = 400.0
+offset_bottom = 345.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -180.0
+offset_top = -415.0
+offset_right = 180.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 4
+
+[node name="PlayerBar" type="TextureProgressBar" parent="PlayerContainer"]
+layout_mode = 2
+value = 40.0
+texture_under = ExtResource("60_1co3j")
+texture_progress = ExtResource("61_0lemg")
+
+[node name="PlayerHeart" type="TextureRect" parent="PlayerContainer/PlayerBar"]
+layout_mode = 0
+offset_left = -43.0
+offset_top = -15.0
+offset_right = 120.0
+offset_bottom = 127.0
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("62_jv8xq")
+
+[node name="PlayerBarLabel" type="Label" parent="PlayerContainer/PlayerBar/PlayerHeart"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerImage" type="TextureRect" parent="PlayerContainer"]
+material = SubResource("ShaderMaterial_p8n16")
+layout_mode = 2
+texture = ExtResource("4_si1rq")
+
+[node name="AttackParams" type="TextureRect" parent="PlayerContainer/PlayerImage"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -78.0
+offset_top = -126.0
+offset_right = 122.0
+offset_bottom = 74.0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("64_j0wsv")
+
+[node name="PlayerAttackLabel" type="Label" parent="PlayerContainer/PlayerImage/AttackParams"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 80
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DefenceParams" type="TextureRect" parent="PlayerContainer/PlayerImage"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -122.0
+offset_top = -127.0
+offset_right = 78.0
+offset_bottom = 73.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("65_t5r4p")
+
+[node name="PlayerDefenceLabel" type="Label" parent="PlayerContainer/PlayerImage/DefenceParams"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 80
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="PlayerDamageNumber" type="Label" parent="PlayerContainer/PlayerImage"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 115.0
+offset_right = 192.0
+offset_bottom = 202.0
+scale = Vector2(1e-05, 1e-05)
+pivot_offset = Vector2(20, 45)
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 64
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 4
+
+[node name="ManaTexture" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 114.0
+offset_top = 1214.0
+offset_right = 244.0
+offset_bottom = 1810.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("66_5bo5c")
+
+[node name="ManaBar" type="TextureProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -320.0
+offset_top = 1292.0
+offset_right = -252.0
+offset_bottom = 1694.0
+grow_horizontal = 2
+scale = Vector2(0.5, 0.5)
+value = 100.0
+fill_mode = 3
+texture_progress = ExtResource("67_l8b7j")
+
+[node name="Mana" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 45.0
+offset_top = -458.0
+offset_right = 245.0
+offset_bottom = -258.0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("69_h7md4")
+expand_mode = 1
+metadata/_edit_group_ = true
+
+[node name="ManaLabel" type="Label" parent="Mana"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(100, 93)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 96
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -257.0
+offset_top = -285.0
+offset_right = 3.0
+offset_bottom = -153.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.95, 0.95)
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("13_81gjr")
+metadata/_edit_group_ = true
+
+[node name="AttackButtonLabel" type="Label" parent="AttackButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "ЗАВЕРШИТЬ
+ХОД"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnemyButton" type="TextureButton" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -257.0
+offset_top = -285.0
+offset_right = 3.0
+offset_bottom = -153.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.95, 0.95)
+disabled = true
+texture_disabled = ExtResource("79_hauif")
+metadata/_edit_group_ = true
+
+[node name="EnemyAttackButtonLabel" type="Label" parent="EnemyButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "ХОД
+ПРОТИВНИКА"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("25_t3okm")
+
+[node name="HitSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("26_c55wv")
+
+[node name="ShieldSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("28_d8juv")
+
+[node name="PotionSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("29_fse6i")
+volume_db = 19.675
+
+[node name="PoisonSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("71_21vn4")
+volume_db = 19.675
+
+[node name="FailSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("72_xvi21")
+volume_db = 19.675
+
+[node name="VampireSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("79_1dhok")
+volume_db = 19.675
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("28_svjnu")
+autoplay = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_pl8yj")
+}
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+script = ExtResource("31_44sbw")
+
+[node name="AdBackground" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.169, 0.196, 0.227, 0.5)
+
+[node name="ColorRect" type="ColorRect" parent="AdBackground"]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 165.0
+offset_right = 811.0
+offset_bottom = 594.0
+color = Color(0.168627, 0.196078, 0.227451, 1)
+
+[node name="AdsLabel" type="Label" parent="AdBackground/ColorRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -364.0
+offset_top = 40.0
+offset_right = 364.0
+offset_bottom = 258.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "Получить +5 энергии за просмотр рекламы?"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="AdBackground/ColorRect"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -262.0
+offset_top = -182.0
+offset_right = 262.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="DeclineButton" type="TextureButton" parent="AdBackground/ColorRect/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("79_hauif")
+
+[node name="DeclineAdsLabel" type="Label" parent="AdBackground/ColorRect/HBoxContainer/DeclineButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 28
+text = "ОТКАЗАТЬСЯ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SuccessButton" type="TextureButton" parent="AdBackground/ColorRect/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("13_81gjr")
+
+[node name="SuccessAdsLabel" type="Label" parent="AdBackground/ColorRect/HBoxContainer/SuccessButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 28
+text = "ПОЛУЧИТЬ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationShield" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_top = -323.0
+offset_right = 104.0
+offset_bottom = -123.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("65_t5r4p")
+
+[connection signal="camera_shake" from="." to="Camera2D" method="_on_battle_scene_camera_shake"]
+[connection signal="pressed" from="AttackButton" to="." method="_on_attack_button_pressed"]
+[connection signal="pressed" from="EnemyButton" to="." method="_on_attack_button_pressed"]
+[connection signal="pressed" from="AdBackground/ColorRect/HBoxContainer/DeclineButton" to="." method="_on_decline_button_pressed"]
+[connection signal="pressed" from="AdBackground/ColorRect/HBoxContainer/SuccessButton" to="." method="_on_success_button_pressed"]

@@ -1,0 +1,15 @@
+keys,ru,en
+Text/95/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/96/text,Какой кусочек сыра легче растереть: твёрдый или мягкий?,Which piece of cheese is easier to grate: hard or soft?
+Choice/97/text,Мягкий кусочек,Soft piece
+Choice/97/disabled_text,
+Text/98/text,Неправильно!,Wrong!
+Choice/99/text,Твёрдый кусочек,Hard piece
+Choice/99/disabled_text,
+Text/9a/text,Правильно,That's right
+Text/9b/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/9c/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/9d/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/9e/text,Они растираются одинаково,They grate the same way
+Choice/9e/disabled_text,
+Text/9f/text,Неправильно!,Wrong!

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://driddrr47k4wg"]
+
+[ext_resource type="Texture2D" uid="uid://s6ghdj1qa7v0" path="res://sprites/weapons/tile_health.png" id="1_48xu6"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_o1c6a"]
+
+[resource]
+script = ExtResource("1_o1c6a")
+tile_type = 2
+front_image = ExtResource("1_48xu6")
+tile_name = "Склянка здоровья"
+tile_label = "Здоровье +10"
+effect = 10
+mana_drain = 0

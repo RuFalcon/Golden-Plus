@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cv3bhfbxa7krw"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_b6gi8"]
+[ext_resource type="Texture2D" uid="uid://b1t3so3oh42bg" path="res://sprites/personas/carrot_rabbit.png" id="1_ucn3f"]
+[ext_resource type="Resource" uid="uid://dvyj0d3uj7kpu" path="res://tiles/gold_axe.tres" id="2_006gj"]
+
+[resource]
+script = ExtResource("1_b6gi8")
+name = "Carrot Rabbit"
+enemy_image = ExtResource("1_ucn3f")
+scene_link = ""
+attack = 50
+defence = 20
+health = 150
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_006gj")

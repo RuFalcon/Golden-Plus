@@ -1,0 +1,15 @@
+keys,ru,en
+Text/27/text,"Из-за поворота появился старец Батон — длинный, как французский багет, с морщинами, словно его передержали в духовке.","From around the corner came the elder Baton, as long as a French baguette, wrinkled as if it had been kept in the oven too long."
+Text/28/text,В одной миске тёплое молоко, в другой холодное. В какой печенье размокнет быстрее?,There is warm milk in one bowl and cold milk in the other. Which one will soak the cookies faster?
+Choice/29/text,В тёплом молоке,Warm milk
+Choice/29/disabled_text,
+Text/2a/text,Правильно,That's right
+Text/2b/text,Ты получаешь +5 энергии!,You get +5 mana!
+Text/2c/text,Ты полностью восстанавливаешь здоровье!,You're fully restoring your health!
+Text/2d/text,"Ага, иди уже. И помни, герой, настоящие битвы ведутся не с врагами, а с самим собой.",“Yeah, go already. And remember, hero, the real battles are fought not with your enemies, but with yourself.”
+Choice/2e/text,В холодном молоке,Cold milk
+Choice/2e/disabled_text,
+Text/2f/text,Неправильно!,Wrong!
+Choice/30/text,Одинаково быстро,Equally fast
+Choice/30/disabled_text,
+Text/31/text,Неправильно!,Wrong!

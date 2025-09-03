@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://bvgf5uqxx3yer"]
+
+[ext_resource type="Texture2D" uid="uid://bjn5kj5enp443" path="res://sprites/weapons/tile_golden_bow.png" id="1_2hv5h"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_mfysg"]
+
+[resource]
+script = ExtResource("1_mfysg")
+tile_type = 0
+front_image = ExtResource("1_2hv5h")
+tile_name = "Золотой лук"
+tile_label = "Атака +35"
+effect = 35
+mana_drain = 0

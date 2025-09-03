@@ -1,0 +1,371 @@
+[gd_scene load_steps=8 format=3 uid="uid://ov6ij4s7x0j5"]
+
+[ext_resource type="Script" uid="uid://ci5dwx8tu7mbh" path="res://scripts/win_battle.gd" id="1_uns1e"]
+[ext_resource type="Texture2D" uid="uid://dl5afo7dlhxbx" path="res://sprites/backgrounds/background.jpg" id="2_yysww"]
+[ext_resource type="Texture2D" uid="uid://bco8e6e3ppqni" path="res://sprites/GreenButton.png" id="3_1etqe"]
+[ext_resource type="Texture2D" uid="uid://diweqyxjwsqm5" path="res://sprites/weapons/tile_gold_sword.png" id="4_p5kkg"]
+[ext_resource type="AudioStream" uid="uid://170bvkldcj81" path="res://sound/pickupCoin.wav" id="4_xg3eq"]
+[ext_resource type="Texture2D" uid="uid://bctmu206bakjj" path="res://sprites/weapons/tile_sword.png" id="5_5t2wd"]
+[ext_resource type="AudioStream" uid="uid://cw1o47wr4n3gu" path="res://sound/tadaa-47995.mp3" id="5_gm7rt"]
+
+[node name="WinBattle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uns1e")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_yysww")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -244.5
+offset_top = 60.0
+offset_right = 244.5
+offset_bottom = 232.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 128
+text = "Победа!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VictorySound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_gm7rt")
+autoplay = true
+
+[node name="ChooseCardSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_xg3eq")
+
+[node name="BackgroundRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -550.0
+offset_right = 400.0
+offset_bottom = 590.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.168627, 0.196078, 0.227451, 1)
+
+[node name="LabelPrize" type="Label" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -399.0
+offset_top = 34.0
+offset_right = 397.0
+offset_bottom = 99.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "+5 энергии и +15 здоровья"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelNewCard" type="Label" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -287.5
+offset_top = 152.0
+offset_right = 287.5
+offset_bottom = 239.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 64
+text = "Новая карта"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -290.5
+offset_top = 270.0
+offset_right = 290.5
+offset_bottom = 470.0
+grow_horizontal = 2
+theme_override_constants/separation = 24
+
+[node name="NewWeaponImage" type="TextureRect" parent="BackgroundRect/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("4_p5kkg")
+
+[node name="NewWeaponLabel" type="Label" parent="BackgroundRect/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_font_sizes/font_size = 40
+text = "Атака +50"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BackgroundRect/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NewWeaponName" type="Label" parent="BackgroundRect/HBoxContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_font_sizes/font_size = 40
+text = "Золотой меч: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelClickCard" type="Label" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -357.5
+offset_top = 526.0
+offset_right = 357.5
+offset_bottom = 613.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 40
+text = "Click for a replacement"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -304.0
+offset_top = -468.0
+offset_right = 304.0
+offset_bottom = -64.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/h_separation = 32
+theme_override_constants/v_separation = 32
+columns = 3
+
+[node name="OldWeapon" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OldWeapon2" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon2"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OldWeapon3" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon3"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OldWeapon4" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon4"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OldWeapon5" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon5"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OldWeapon6" type="TextureButton" parent="BackgroundRect/GridContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_5t2wd")
+
+[node name="Label" type="Label" parent="BackgroundRect/GridContainer/OldWeapon6"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 24.0
+offset_right = 59.0
+offset_bottom = 57.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 2
+theme_override_font_sizes/font_size = 24
+text = "Атака +10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelSkip" type="Label" parent="BackgroundRect"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -198.0
+offset_top = -49.0
+offset_right = 198.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.807843, 0.239216, 0.184314, 1)
+theme_override_font_sizes/font_size = 24
+text = "Или пропусти карту без замены"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -130.0
+offset_top = -172.0
+offset_right = 130.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.2, 1.2)
+pivot_offset = Vector2(130, 53)
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("3_1etqe")
+
+[node name="LabelButtonSkip" type="Label" parent="NextButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "ПРОПУСТИТЬ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

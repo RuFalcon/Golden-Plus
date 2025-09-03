@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://cbp2vnimxj07s"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_0uqoh"]
+[ext_resource type="Texture2D" uid="uid://bx5kf81prvf4n" path="res://sprites/personas/chocolate_zombie.png" id="1_sbhmv"]
+[ext_resource type="Resource" uid="uid://d1y3s7530hxja" path="res://tiles/metal_sword.tres" id="2_2yq0l"]
+
+[resource]
+script = ExtResource("1_0uqoh")
+name = ""
+enemy_image = ExtResource("1_sbhmv")
+scene_link = ""
+attack = 55
+defence = 30
+health = 160
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_2yq0l")

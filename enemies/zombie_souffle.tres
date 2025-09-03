@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Enemies" load_steps=4 format=3 uid="uid://f1qg4ckfweyh"]
+
+[ext_resource type="Script" uid="uid://c2qcpbgj1o4pf" path="res://scripts/enemies.gd" id="1_c3yfh"]
+[ext_resource type="Texture2D" uid="uid://dvbe588e2s7l8" path="res://sprites/personas/zombie_souffle.png" id="1_jm0rg"]
+[ext_resource type="Resource" uid="uid://dg7e58avnfu1t" path="res://tiles/vampire.tres" id="2_h7osq"]
+
+[resource]
+script = ExtResource("1_c3yfh")
+name = ""
+enemy_image = ExtResource("1_jm0rg")
+scene_link = ""
+attack = 80
+defence = 20
+health = 200
+can_heal = false
+grid_hard = 4
+new_tile = ExtResource("2_h7osq")

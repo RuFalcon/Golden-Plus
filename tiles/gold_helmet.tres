@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileResource" load_steps=3 format=3 uid="uid://dodx5vwxfq0ht"]
+
+[ext_resource type="Texture2D" uid="uid://cat4br10xljup" path="res://sprites/weapons/tile_gold_helmet.png" id="1_lm75o"]
+[ext_resource type="Script" uid="uid://rrholxfp8v7l" path="res://scripts/tile_resource.gd" id="1_whn5f"]
+
+[resource]
+script = ExtResource("1_whn5f")
+tile_type = 1
+front_image = ExtResource("1_lm75o")
+tile_name = "Золотой шлем"
+tile_label = "Защита +40"
+effect = 40
+mana_drain = 1
